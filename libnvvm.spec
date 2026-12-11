@@ -7,7 +7,7 @@
 %global major_package_version 13-1
 
 Name:           %(echo %real_name | tr '_' '-')
-Version:        13.5.37
+Version:        13.5.79
 Release:        1%{?dist}
 Summary:        CUDA NVVM
 License:        CUDA Toolkit
@@ -65,6 +65,9 @@ cp -fr nvvm/lib64/* %{buildroot}%{_libdir}/
 %{_prefix}/nvvm
 
 %changelog
+* Fri Dec 11 2026 Simone Caronni <negativo17@gmail.com> - 13.5.79-1
+- Update to 13.5.79.
+
 * Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 13.5.37-1
 - Update to 13.5.37.
 
